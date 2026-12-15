@@ -17,7 +17,7 @@ THIS IS A VERY LONG DESCRIPTION OF ME 😭
 </p>
 <p align="center">
   <img src="duke-java.gif" width="120" alt="Duke Java" />
-  <img src="frc-first.gif" width="120" alt="FRC First" />
+  <img src="frc-first.gif" width="220" alt="FRC First" />
   <img src="robotnauts-robonauts.gif" width="120" alt="Robonauts" />
 </p>
 
