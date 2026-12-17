@@ -7,7 +7,7 @@ Horse girls for Life.
 
 THIS IS A VERY LONG DESCRIPTION OF ME 😭
 
-* 🌍  I'm based in United States
+* 🌍  I'm based in United States/Japan
 * ✉️  You can contact me at [ILOVEOGURI@icloud.com](mailto:ILOVEOGURI@icloud.com)
 * 🧠  I'm currently learning Rust and being a Chud
 * 💬  Ask me about Agnes Tachyon the Horse 🐴
